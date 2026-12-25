@@ -23,6 +23,9 @@ Alle kjører lokalt i nettleseren. Ingenting du skriver inn blir sendt eller lag
 | [Reisefradrag 2026/2027](https://rosaasen.github.io/reisefradrag.html) | Pendlerfradrag: 1,90 kr/km, bunnfradrag 12 000 kr, bom og ferge, skattebesparelse |
 | [Sykepenger og foreldrepenger](https://rosaasen.github.io/sykepenger-foreldrepenger.html) | 100 % eller 80 % foreldrepenger, 6G-taket, sykepenger for ansatt og selvstendig |
 | [Purring og inkassovarsel](https://rosaasen.github.io/purring-inkasso.html) | Forsinkelsesrente 2026/2027, purregebyr, betalingsoppfordring og lovlige frister |
+| [Lønnskalkulator 2027 (brutto til netto)](https://rosaasen.github.io/lonnskalkulator-2027.html) | Gratis i nettleser |
+| [Utbytte vs. lønn 2027 (AS-eier)](https://rosaasen.github.io/utbytte-vs-lonn-2027.html) | Gratis i nettleser |
+| [Timepris-kalkulator for håndverker og bygg](https://rosaasen.github.io/timepris-bygg-kalkulator.html) | Gratis i nettleser |
 
 ## Åpne repoer
 
