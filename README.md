@@ -20,6 +20,9 @@ Alle kjører lokalt i nettleseren. Ingenting du skriver inn blir sendt eller lag
 | [ENK vs. AS](https://rosaasen.github.io/#selskapsform) | Skatt, sykepenger og ansvar for 2026 og 2027 |
 | [CS2 eDPI & Autoexec Generator (EN)](https://rosaasen.github.io/cs2-config.html) | eDPI, cm/360, 4:3 stretched, launch options and downloadable `autoexec.cfg` |
 | [SKÅDIS & Gridfinity STL Generator (EN)](https://rosaasen.github.io/3d-generator.html) | Parametric browser STL generator (instant binary `.stl` download) |
+| [Reisefradrag 2026/2027](https://rosaasen.github.io/reisefradrag.html) | Pendlerfradrag: 1,90 kr/km, bunnfradrag 12 000 kr, bom og ferge, skattebesparelse |
+| [Sykepenger og foreldrepenger](https://rosaasen.github.io/sykepenger-foreldrepenger.html) | 100 % eller 80 % foreldrepenger, 6G-taket, sykepenger for ansatt og selvstendig |
+| [Purring og inkassovarsel](https://rosaasen.github.io/purring-inkasso.html) | Forsinkelsesrente 2026/2027, purregebyr, betalingsoppfordring og lovlige frister |
 
 ## Åpne repoer
 
