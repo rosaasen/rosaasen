@@ -20,16 +20,22 @@ Alle kjører i nettleseren. Ingenting du skriver inn blir sendt eller lagret.
 ## Åpne repoer
 
 - [rosaasen.github.io](https://github.com/rosaasen/rosaasen.github.io) – kildekoden til kalkulatorene over.
-- [ada-pay-widget](https://github.com/rosaasen/ada-pay-widget) – betalingswidget for ADA på Cardano Preprod-testnett, med et `<ada-pay-widget>`-element og kontroll av betalingen via Koios. [Demo](https://rosaasen.github.io/ada-pay-widget/).
+- [norsk-skatt-2026](https://github.com/rosaasen/norsk-skatt-2026) – norske skattesatser (2026/2027) i JSON + null-avhengighets JS og Python.
+- [norwegian-invoice-kid](https://github.com/rosaasen/norwegian-invoice-kid) – KID (MOD10/MOD11), org.nr og kontonr i TypeScript og Python. [Demo](https://rosaasen.github.io/norwegian-invoice-kid/).
+- [ada-pay-widget](https://github.com/rosaasen/ada-pay-widget) – betalingswidget for ADA på Cardano Preprod-testnett med `<ada-pay-widget>` og Koios. [Demo](https://rosaasen.github.io/ada-pay-widget/).
 - [3d-desk-ev-samples](https://github.com/rosaasen/3d-desk-ev-samples) – gratis testmodeller i OpenSCAD og STL for SKÅDIS og Gridfinity, MIT-lisens.
 - [cs2-frametime-checklist](https://github.com/rosaasen/cs2-frametime-checklist) – skrivebeskyttet PowerShell-diagnostikk og sjekkliste for frametime i CS2 på Windows.
 
-## Betalte maler og oppsett
+## Digitale pakker (direkte nedlasting via Stripe)
 
-- **Kommer** – Teoriprøven: øving til teoriprøven klasse B.
-- **Kommer** – Klagehjelpen: ferdige klage- og reklamasjonsbrev.
-- **Kommer** – Årsoppgjør- og Skattepakke 2026/2027: Excel-kalkulatorer for ENK og små AS.
-- **Kommer** – ByggKalk v1: kalkyleverktøy for byggeoppdrag.
-- **Kommer** – Privatøkonomi og Boliglån 2027: regneark for budsjett og boliglån.
+- [Privatøkonomi og Boliglån 2027 — 299 kr](https://buy.stripe.com/dRm9AS3Fc2Yt7Gldhm77O00) – Excel-pakke for budsjett og boliglån.
+- [Årsoppgjør- og Skattepakke 2026/2027 (ENK & AS) — 390 kr](https://buy.stripe.com/3cIdR86Ro42x3q52CI77O01) – Excel-kalkulatorer for ENK og små AS.
+- [ByggKalk v1 – Kalkyleverktøy for byggeoppdrag — 390 kr](https://buy.stripe.com/6oU3cu8ZwbuZ4u95OU77O02) – tilbuds- og dekningsbidragskalkyle i Excel.
+- [CS2 Frametime Guide 2027 — $9](https://buy.stripe.com/dRm4gyejQ6aF7Glelq77O03) – PresentMon-måling, 4:3-oppløsning og AMD-tuning.
+- [SKÅDIS & Gridfinity 3D Desk Pack (6 STL) — $14](https://buy.stripe.com/9B67sKcbI1Up1hXelq77O04) – 6 printklare STL-modeller.
+- [EV Charger 3D Holders Pack (Zaptec Go, Easee, Type 2) — $9](https://buy.stripe.com/28E3cucbI9mR8Kpdhm77O05) – veggholdere for elbillader og kabel.
+- [2027 Finance & Habit System (Excel) — $14](https://buy.stripe.com/8x2eVc3Fc6aF0dT3GM77O06) – engelsk Excel-budsjett og vaneoversikt.
+
+**Kommer snart:** Teoriprøven (klasse B) og Klagehjelpen (ferdige klage- og reklamasjonsbrev).
 
 Kalkulatorene er veiledende og erstatter ikke råd fra fagperson.
